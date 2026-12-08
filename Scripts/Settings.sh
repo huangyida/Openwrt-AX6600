@@ -28,6 +28,7 @@ apply_sed_to_matches "./feeds/luci/collections/" "Makefile" "/attendedsysupgrade
 #修改默认主题
 #sed -i "s/luci-theme-bootstrap/luci-theme-$WRT_THEME/g" $(find ./feeds/luci/collections/ -type f -name "Makefile")
 #sed -i "s/luci-theme-.*$/luci-theme-bootstrap/g" $(find ./feeds/luci/collections/ -type f -name "Makefile")
+apply_sed_to_matches "./feeds/luci/collections/" "Makefile" "s/luci-theme-bootstrap/luci-theme-7dollar/g"
 
 #修改immortalwrt.lan关联IP
 if [ -n "$WRT_IP" ]; then
